@@ -1,0 +1,10 @@
+{
+  "version": "0.2.0",
+  "configurations": [{
+    "name": "Fionna Flutter Web",
+    "request": "launch",
+    "type": "dart",
+    "deviceId": "chrome",
+    "args": ["--web-hostname", "localhost", "--web-port", "5173", "--dart-define=API_BASE_URL=http://localhost:8000"]
+  }]
+}
